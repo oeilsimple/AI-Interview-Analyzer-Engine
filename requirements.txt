@@ -1,0 +1,5 @@
+openai-whisper
+sentence-transformers
+spacy
+PyPDF2
+opencv-python

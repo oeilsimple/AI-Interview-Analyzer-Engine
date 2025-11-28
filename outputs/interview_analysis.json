@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "audio_file": "/home/priyal/Desktop/work/interview_analyzer/inputs/priyal-mehta.mp4",
+    "resume_file": "/home/priyal/Desktop/work/interview_analyzer/inputs/priyal_mehta_resume.pdf",
+    "question": "tell me about your experience",
+    "analysis_duration_sec": 7.78
+  },
+  "results": {
+    "transcript": " Hi, my name is Priya Almata. I am an AIML engineer with over two years of experience and developing production-ready AI systems. I specialize in language models, radio pipelines, and LPE and computer vision. In my current role, at the ocean to TI, I build a document intelligence platforms, find your LLAMs and optimize inference for high volume use cases. I have also worked on your low-based real-time detection, cleavage multi-model search, and audio analytics using WISPERX. I enjoy solving real-world problems using scalable AI solutions and continuously improving accuracy and performance. I am looking forward to contributing my skills to a role where I can work on innovative AI products and deliver my server in-flight. Thank you.",
+    "scores": {
+      "communication": 0.99,
+      "technical_relevance": 0.4,
+      "confidence": 0.83,
+      "clarity": 1.0,
+      "overall_quality": 0.78
+    },
+    "skills_detected_resume": [
+      "retrieval-augmented generation (rag",
+      "python",
+      "bert",
+      "machine learning engineer 08/2023",
+      "qdrant",
+      "mongodb",
+      "crm",
+      "hugging face transformers",
+      "school of computer science & information technology",
+      "ocr",
+      "langchain",
+      "foundation of design uprising unit indore",
+      "computer vision",
+      "lora",
+      "redis"
+    ],
+    "skills_detected_answer": [
+      "lpe",
+      "aiml",
+      "ai",
+      "computer vision"
+    ],
+    "relevance_score": 0.4,
+    "summary": [
+      "Good performance (Score: 0.78/1.0)",
+      "Strong areas: communication, confidence, clarity",
+      "Demonstrated 1 resume skills: computer vision"
+    ]
+  }
+}
