@@ -1,8 +1,6 @@
-# AI Engineer Technical Assessment - Complete Solution
-
 ## 📋 Overview
 
-This repository contains a complete implementation of Dropty's AI Engineer Technical Assessment, including an AI Interview Analyzer Engine, vector database for resume matching, proctoring tools, and comprehensive architectural documentation.
+This repository contains a complete implementation of an AI Interview Analyzer Engine, vector database for resume matching, proctoring tools, and comprehensive architectural documentation.
 
 ## 🚀 Features Implemented
 
@@ -35,7 +33,7 @@ This repository contains a complete implementation of Dropty's AI Engineer Techn
 ```
 interview-analyzer/
 │
-├── interview_analyzer.py                    # Main entry point for interview analyzer
+├── interview_analyzer.py      # Main entry point for interview analyzer
 ├── config.py                  # Configuration and constants
 ├── models.py                  # AI model management
 ├── processors.py              # Audio and PDF processing
@@ -49,7 +47,7 @@ interview-analyzer/
 │
 ├── requirements.txt          # Python dependencies
 ├── README.md                # This file
-└── ANSWERS.md               # Written answers to assessment questions
+└── ANSWERS.pdf               # Written answers to assessment questions
 ```
 
 ## 🛠️ Installation
@@ -81,7 +79,7 @@ sudo apt update && sudo apt install ffmpeg
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/Priyal-0911/interview-analyzer.git
 cd interview-analyzer
 
 # Create virtual environment (recommended)
@@ -103,7 +101,7 @@ python -m spacy download en_core_web_sm
 python interview_analyzer.py \
     --audio sample_audio.mp3 \
     --resume candidate_resume.pdf \
-    --question "Explain the difference between supervised and unsupervised learning" \
+    --question "Tell me about your experience in AI/ML" \
     --output results.json
 ```
 
@@ -184,40 +182,6 @@ remaining = limiter.get_remaining_requests(user_id)
 print(f"Remaining requests: {remaining}")
 ```
 
-## 📊 Example Output
-
-### Interview Analysis Result
-
-```json
-{
-  "metadata": {
-    "audio_file": "sample_interview.mp3",
-    "resume_file": "john_doe_resume.pdf",
-    "question": "Explain REST API design principles",
-    "analysis_duration_sec": 12.45
-  },
-  "results": {
-    "transcript": "REST APIs follow...",
-    "scores": {
-      "communication": 0.85,
-      "technical_relevance": 0.92,
-      "confidence": 0.78,
-      "clarity": 0.88,
-      "overall_quality": 0.86
-    },
-    "skills_detected_resume": ["python", "rest api", "docker", "aws"],
-    "skills_detected_answer": ["rest api", "http", "json", "api"],
-    "relevance_score": 0.73,
-    "summary": [
-      "Excellent performance (Score: 0.86/1.0)",
-      "Strong areas: technical_relevance, clarity",
-      "Strong alignment with resume (Similarity: 0.73)",
-      "Demonstrated 2 resume skills: rest api, api"
-    ]
-  }
-}
-```
-
 ## 🧪 Testing
 
 Run individual components:
@@ -243,7 +207,7 @@ python rate_limiter.py
 
 ### Written Answers
 
-See `ANSWERS.md` for detailed answers to all assessment questions including:
+See `ANSWERS.pdf` for detailed answers to all assessment questions including:
 - Q1: Fair and explainable LLM scoring
 - Q2: Cheating detection methods
 - Q4: Proctoring implementation strategies
@@ -256,7 +220,7 @@ See `ANSWERS.md` for detailed answers to all assessment questions including:
 
 ### Architecture Diagrams
 
-Refer to `ANSWERS.md` for detailed system architecture, including:
+Refer to `ANSWERS.pdf` for detailed system architecture, including:
 - End-to-end interview pipeline
 - GPU inference architecture
 - Auto-scaling setup
@@ -368,8 +332,8 @@ This project is created for assessment purposes. For educational and evaluation 
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@yourusername]
-- Email: your.email@example.com
+- GitHub: [https://github.com/Priyal-0911]
+- Email: priyalmehta921@gmail.com
 
 ## 🙏 Acknowledgments
 
@@ -383,11 +347,5 @@ This project is created for assessment purposes. For educational and evaluation 
 
 For issues or questions about this implementation:
 1. Check the troubleshooting section
-2. Review `ANSWERS.md` for detailed explanations
+2. Review `ANSWERS.pdf` for detailed explanations
 3. Open an issue in the repository
-
----
-
-**Assessment Completed:** November 2024  
-**Duration:** 72 hours  
-**Status:** ✅ All sections implemented
